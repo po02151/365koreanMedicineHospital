@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <title>지점안내 > 진료안내/오시는길</title>
+    <style>
+        @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
+        .pretendard {
+          font-family: 'Pretendard Variable', sans-serif;
+        }
+
+        @font-face {
+            font-family: 'ONE-Mobile-Title';
+            src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/ONE-Mobile-Title.woff') format('woff');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        .one{
+            font-family: 'ONE-Mobile-Title';
+        }
+
+        *{letter-spacing: -1px;}
+    </style>
+</head>
+<body class="pretendard">
+    <header class="z-[9999] fixed left-0 top-0 w-full">
+        <div id="header_pc" class="lg:block hidden bg-white transition-all duration-300 ease-out">
+            <div class="w-[90%] mx-auto flex justify-between">
+                <h1 class="w-[14%]">
+                    <a href="../index.html" class="block w-full max-w-[244px] h-[90px] bg-center bg-contain bg-no-repeat" style="background-image: url('../assets/images/global/logo.png');">
+                        <span class="sr-only">365매일한방병원 로고</span>
+                    </a>
+                </h1>
+                <nav id="nav" class="w-[86%] group flex flex-col justify-end text-center">
+                    <ul class="tracking-[-1px] text-black font-semibold text-lg flex justify-end 2xl:gap-[4%] gap-[2%]">
+                        <li>
+                            <a href="../hospital-intro/hospital_intro.html" class="menu1 hover:text-[#12757C] transition-all duration-300 ease-out block w-[115px] leading-[90px]">
+                                <span class="relative
+                                    after:hidden after:content-[''] after:w-[6px] after:h-[6px] after:rounded-full after:bg-[#12757C] after:absolute after:right-[-10px] after:top-[-5px]">
+                                    병원소개
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../aftereffects_traffic_accident/traffic-accident-clinic.html" class="menu2 hover:text-[#12757C] transition-all duration-300 ease-out block w-[110px] leading-[90px]">
+                                <span class="relative
+                                    after:hidden after:content-[''] after:w-[6px] after:h-[6px] after:rounded-full after:bg-[#12757C] after:absolute after:right-[-10px] after:top-[-5px]">
+                                    교통사고후유증
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../neck/turtle-neck.html" class="menu3 hover:text-[#12757C] transition-all duration-300 ease-out block w-[70px] leading-[90px]">
+                                <span class="relative
+                                    after:hidden after:content-[''] after:w-[6px] after:h-[6px] after:rounded-full after:bg-[#12757C] after:absolute after:right-[-10px] after:top-[-5px]">
+                                    척추/관절
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../anticancer_clinic/anticancer_clinic.html" class="menu4 hover:text-[#12757C] transition-all duration-300 ease-out block w-[115px] leading-[90px]">
+                                <span class="relative
+                                    after:hidden after:content-[''] after:w-[6px] after:h-[6px] after:rounded-full after:bg-[#12757C] after:absolute after:right-[-10px] after:top-[-5px]">
+                                    항암/면역클리닉
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../treatment_info/manual_therapy.html" class="menu5 hover:text-[#12757C] transition-all duration-300 ease-out block w-[70px] leading-[90px]">
+                                <span class="relative
+                                    after:hidden after:content-[''] after:w-[6px] after:h-[6px] after:rounded-full after:bg-[#12757C] after:absolute after:right-[-10px] after:top-[-5px]">
+                                    치료안내
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../info/info_medical_staff.html" class="menu6 hover:text-[#12757C] transition-all duration-300 ease-out block w-[70px] leading-[90px]">
+                                <span class="relative
+                                    after:hidden after:content-[''] after:w-[6px] after:h-[6px] after:rounded-full after:bg-[#12757C] after:absolute after:right-[-10px] after:top-[-5px]">
+                                    지점안내
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../reservation_consultation/naver_talktalk.html" class="menu7 hover:text-[#12757C] transition-all duration-300 ease-out block w-[70px] leading-[90px]">
+                                <span class="relative
+                                    after:hidden after:content-[''] after:w-[6px] after:h-[6px] after:rounded-full after:bg-[#12757C] after:absolute after:right-[-10px] after:top-[-5px]">
+                                    예약상담
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="../index.html" class="menu8 hover:text-[#12757C] transition-all duration-300 ease-out block w-[80px] leading-[90px]">
+                                <span class="relative
+                                    after:hidden after:content-[''] after:w-[6px] after:h-[6px] after:rounded-full after:bg-[#12757C] after:absolute after:right-[-10px] after:top-[-5px]">
+                                    자유게시판
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="h-0 opacity-0 invisible text-[rgba(64,64,64,0)] group-hover:text-neutral-700 group-hover:text-neutral-700 group-hover:h-auto group-hover:opacity-100 group-hover:visible transition-all duration-500 ease-out flex justify-end 2xl:gap-[4%] gap-[2%] text-center font-semibold text-base tracking-[-1px]">
+                        <li class="menuBox1">
+                            <div class="w-[115px] flex flex-col gap-3">
+                                <a href="hospital-intro/hospital_intro.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    병원소개
+                                </a>
+                                <a href="hospital-intro/location.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    오시는길/진료안내
+                                </a>
+                            </div>
+                        </li>
+                        <li class="menuBox2">
+                            <div class="w-[110px] flex flex-col gap-3">
+                                <a href="../aftereffects_traffic_accident/traffic-accident-clinic.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    교통사고클리닉
+                                </a>
+                            </div>
+                        </li>
+                        <li class="menuBox3">
+                            <div class="w-[70px] flex flex-col gap-3">
+                                <a href="../neck/turtle-neck.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    척추치료
+                                </a>
+                                <!-- <a href="" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    관절치료
+                                </a> -->
+                            </div>
+                        </li>
+                        <li class="menuBox4">
+                            <div class="w-[115px] flex flex-col gap-3">
+                                <a href="../anticancer_clinic/anticancer_clinic.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    항암·면역클리닉
+                                </a>
+                            </div>
+                        </li>
+                        <li class="menuBox5">
+                            <div class="w-[70px] flex flex-col gap-3">
+                                <a href="../treatment_info/manual_therapy.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    도수치료
+                                </a>
+                                <a href="../treatment_info/chuna_therapy.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    추나요법
+                                </a>
+                                <a href="../treatment_info/rehabilitation_after_surgery.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    수술후재활
+                                </a>
+                            </div>
+                        </li>
+                        <li class="menuBox6">
+                            <div class="w-[70px] flex flex-col gap-3">
+                                <a href="../info/info_medical_staff.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    동대문점
+                                </a>
+                                <a href="../info/info_medical_staff.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    안양평촌점
+                                </a>
+                                <a href="../info/info_medical_staff.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    분당성남점
+                                </a>
+                                <a href="../info/info_medical_staff.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    경기광주점
+                                </a>
+                            </div>
+                        </li>
+                        <li class="menuBox7">
+                            <div class="w-[70px] flex flex-col gap-3">
+                                <a href="../reservation_consultation/naver_talktalk.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    네이버톡톡
+                                </a>
+                                <a href="../reservation_consultation/naver_reservation.html" class="hover:text-[#12757C] transition-all ease-out duration-300 block">
+                                    네이버예약
+                                </a>
+                            </div>
+                        </li>
+                        <li class="menuBox8">
+                            <span class="w-[80px] block text-transparent select-none">자유게시판</span>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <!-- pc Fin -->
+        
+        <div id="header_mo" class="lg:hidden block bg-white">
+            <div class="relative border-b border-neutral-200">
+                <button id="hamburger" class="absolute left-[5%] top-1/2 transform -translate-y-1/2 transition transition-all duration-300 ease-out lg:hidden flex flex-col justify-center gap-[5px] w-9 h-9">
+                    <span class="transition transition-all duration-300 ease-out rounded-lg block w-[26px] h-[3px] rounded-full bg-neutral-900"></span>
+                    <span class="transition transition-all duration-300 ease-out rounded-lg block w-[18px] h-[3px] rounded-full bg-neutral-900"></span>
+                    <span class="transition transition-all duration-300 ease-out rounded-lg block w-[23px] h-[3px] rounded-full bg-neutral-900"></span>
+                </button>
+                <span class="block mx-auto md:w-[244px] w-[183px] md:h-[80px] h-[60px] bg-center bg-contain bg-no-repeat" style="background-image: url('../assets/images/global/logo.png');"></span>
+            </div>
+
+            <nav class="fixed z-[9999] md:top-[80px] top-[60px] right-[-100%] w-full bg-white transition-all duration-300 ease-out md:h-[calc(100vh-80px)] h-[calc(100vh-60px)] overflow-auto">
+                <ul class="flex mx-auto flex-col justify-center items-center text-neutral-900 font-semibold text-2xl">
+                    <li class="w-full overflow-hidden">
+                        <div class="siteMap-accordion-header border-b border-neutral-200 relative cursor-pointer transition-all duration-500 ease-out">
+                            <div class="px-[5%] box-border flex justify-between items-center box-border">
+                                <h2 class="cursor-pointer leading-[70px] block">
+                                    회사소개
+                                </h2>
+                                <svg class="absolute top-6 right-[5%] origin-center transform size-5 transform transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>    
+                            </div>                         
+                        </div>
+                        <!-- depth1 Fin -->
+                        <div class="siteMap-accordion-content px-[5%] box-border text-neutral-700 font-semibold text-base box-border max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <ul class="flex flex-col gap-3 py-5">
+                                <li>
+                                    <a href="../hospital-intro/hospital_intro.html" class="block">
+                                        병원소개
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="../hospital-intro/location.html" class="block">
+                                        오시는길/진료안내
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- depth2 Fin -->
+                    </li>
+                    <li class="w-full overflow-hidden">
+                        <div class="siteMap-accordion-header border-b border-neutral-200 relative cursor-pointer transition-all duration-500 ease-out">
+                            <div class="px-[5%] box-border flex justify-between items-center box-border">
+                                <h2 class="cursor-pointer leading-[70px] block">
+                                    교통사고후유증
+                                </h2>
+                                <svg class="absolute top-6 right-[5%] origin-center transform size-5 transform transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>    
+                            </div>                         
+                        </div>
+                        <!-- depth1 Fin -->
+                        <div class="siteMap-accordion-content px-[5%] box-border text-neutral-700 font-semibold text-base box-border max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <ul class="flex flex-col gap-3 py-5">
+                                <li>
+                                    <a href="../aftereffects_traffic_accident/traffic-accident-clinic.html" class="block">
+                                        교통사고클리닉
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- depth2 Fin -->
+                    </li>
+                    <li class="w-full overflow-hidden">
+                        <div class="siteMap-accordion-header border-b border-neutral-200 relative cursor-pointer transition-all duration-500 ease-out">
+                            <div class="px-[5%] box-border flex justify-between items-center box-border">
+                                <h2 class="cursor-pointer leading-[70px] block">
+                                    척추/관절
+                                </h2>
+                                <svg class="absolute top-6 right-[5%] origin-center transform size-5 transform transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>    
+                            </div>                         
+                        </div>
+                        <!-- depth1 Fin -->
+                        <div class="siteMap-accordion-content px-[5%] box-border text-neutral-700 font-semibold text-base box-border max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <ul class="flex flex-col gap-3 py-5">
+                                <li>
+                                    <a href="../neck/turtle-neck.html" class="block">
+                                        척추치료
+                                    </a>
+                                </li>
+                                <!-- <li>
+                                    <a href="" class="block">
+                                        관절치료
+                                    </a>
+                                </li> -->
+                            </ul>
+                        </div>
+                        <!-- depth2 Fin -->
+                    </li>
+                    <li class="w-full overflow-hidden">
+                        <div class="siteMap-accordion-header border-b border-neutral-200 relative cursor-pointer transition-all duration-500 ease-out">
+                            <div class="px-[5%] box-border flex justify-between items-center box-border">
+                                <h2 class="cursor-pointer leading-[70px] block">
+                                    항암/면역클리닉
+                                </h2>
+                                <svg class="absolute top-6 right-[5%] origin-center transform size-5 transform transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>    
+                            </div>                         
+                        </div>
+                        <!-- depth1 Fin -->
+                        <div class="siteMap-accordion-content px-[5%] box-border text-neutral-700 font-semibold text-base box-border max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <ul class="flex flex-col gap-3 py-5">
+                                <li>
+                                    <a href="../anticancer_clinic/anticancer_clinic.html" class="block">
+                                        항암·면역클리닉
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- depth2 Fin -->
+                    </li>
+                    <li class="w-full overflow-hidden">
+                        <div class="siteMap-accordion-header border-b border-neutral-200 relative cursor-pointer transition-all duration-500 ease-out">
+                            <div class="px-[5%] box-border flex justify-between items-center box-border">
+                                <h2 class="cursor-pointer leading-[70px] block">
+                                    치료안내
+                                </h2>
+                                <svg class="absolute top-6 right-[5%] origin-center transform size-5 transform transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>    
+                            </div>                         
+                        </div>
+                        <!-- depth1 Fin -->
+                        <div class="siteMap-accordion-content px-[5%] box-border text-neutral-700 font-semibold text-base box-border max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <ul class="flex flex-col gap-3 py-5">
+                                <li>
+                                    <a href="../treatment_info/manual_therapy.html" class="block">
+                                        도수치료
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="../treatment_info/chuna_therapy.html" class="block">
+                                        추나요법
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="../treatment_info/rehabilitation_after_surgery.html" class="block">
+                                        수술후재활
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- depth2 Fin -->
+                    </li>
+                    <li class="w-full overflow-hidden">
+                        <div class="siteMap-accordion-header border-b border-neutral-200 relative cursor-pointer transition-all duration-500 ease-out">
+                            <div class="px-[5%] box-border flex justify-between items-center box-border">
+                                <h2 class="cursor-pointer leading-[70px] block">
+                                    지점안내
+                                </h2>
+                                <svg class="absolute top-6 right-[5%] origin-center transform size-5 transform transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>    
+                            </div>                         
+                        </div>
+                        <!-- depth1 Fin -->
+                        <div class="siteMap-accordion-content px-[5%] box-border text-neutral-700 font-semibold text-base box-border max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <ul class="flex flex-col gap-3 py-5">
+                                <li>
+                                    <a href="../info/info_medical_staff.html" class="block">
+                                        동대문점
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="../info/info_medical_staff.html" class="block">
+                                        안양평촌점
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="../info/info_medical_staff.html" class="block">
+                                        분당성남점
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="../info/info_medical_staff.html" class="block">
+                                        경기광주점
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- depth2 Fin -->
+                    </li>
+                    <li class="w-full overflow-hidden">
+                        <div class="siteMap-accordion-header border-b border-neutral-200 relative cursor-pointer transition-all duration-500 ease-out">
+                            <div class="px-[5%] box-border flex justify-between items-center box-border">
+                                <h2 class="cursor-pointer leading-[70px] block">
+                                    예약상담
+                                </h2>
+                                <svg class="absolute top-6 right-[5%] origin-center transform size-5 transform transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>    
+                            </div>                         
+                        </div>
+                        <!-- depth1 Fin -->
+                        <div class="siteMap-accordion-content px-[5%] box-border text-neutral-700 font-semibold text-base box-border max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <ul class="flex flex-col gap-3 py-5">
+                                <li>
+                                    <a href="../reservation_consultation/naver_talktalk.html" class="block">
+                                        네이버톡톡
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="../reservation_consultation/naver_reservation.html" class="block">
+                                        네이버예약
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- depth2 Fin -->
+                    </li>
+                    <li class="w-full overflow-hidden">
+                        <div class="siteMap-accordion-header border-b border-neutral-200 relative cursor-pointer transition-all duration-500 ease-out">
+                            <div class="px-[5%] box-border flex justify-between items-center box-border">
+                                <h2 class="cursor-pointer leading-[70px] block">
+                                    자유게시판
+                                </h2>
+                                <svg class="absolute top-6 right-[5%] origin-center transform size-5 transform transition-transform duration-300" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>    
+                            </div>                         
+                        </div>
+                        <!-- depth1 Fin -->
+                        <div class="siteMap-accordion-content px-[5%] box-border text-neutral-700 font-semibold text-base box-border max-h-0 overflow-hidden transition-all duration-300 ease-out">
+                            <ul class="flex flex-col gap-3 py-5">
+                                <li>
+                                    <a href="../index.html" class="block">
+                                        자유게시판
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- depth2 Fin -->
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <!-- tab, mo Fin -->
+    </header>
+    <!-- header Fin -->
+
+    <div class="z-[999] fixed right-10 bottom-10 flex flex-col gap-[10px]">
+        <ul class="lg:block flex lg:static fixed lg:w-[88px] w-full bottom-0 left-0 bg-white md:text-sm text-[12px] font-semibold text-neutral-700 lg:rounded-xl rounded-t-2xl shadow-md">
+            <li class="lg:w-auto w-1/4 group lg:border-b border-neutral-200 lg:border-r-0 border-r">
+                <a href="../reservation_consultation/naver_talktalk.html" class="md:h-[88px] h-20 w-full block relative group-hover:text-[#12757C] transition-all duration-300 ease-out">
+                    <span class="block pt-[34px] absolute w-full left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center
+                        before:content-[''] before:absolute before:top-0 before:left-1/2 before:transform before:-translate-x-1/2 before:bg-center before:bg-no-repeat before:bg-contain before:bg-[url('../assets/images/global/quick_talk.png')] before:transition-all before:duration-300 before:ease-out group-hover:before:bg-[url('../assets/images/global/quick_talk_hover.png')] md:before:w-8 before:w-[30px] md:before:h-8 before:h-[30px]">
+                        네이버 톡톡
+                    </span>
+                </a>
+            </li>
+            <li class="lg:w-auto w-1/4 group lg:border-b border-neutral-200 lg:border-r-0 border-r">
+                <a href="../reservation_consultation/naver_reservation.html" class="md:h-[88px] h-20 w-full block relative group-hover:text-[#12757C] transition-all duration-300 ease-out">
+                    <span class="block pt-[34px] absolute w-full left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center
+                        before:content-[''] before:absolute before:top-0 before:left-1/2 before:transform before:-translate-x-1/2 before:bg-center before:bg-no-repeat before:bg-contain before:bg-[url('../assets/images/global/quick_calendar.png')] before:transition-all before:duration-300 before:ease-out group-hover:before:bg-[url('../assets/images/global/quick_calendar_hover.png')] md:before:w-8 before:w-[30px] md:before:h-8 before:h-[30px]">
+                        네이버예약
+                    </span>
+                </a>
+            </li>
+            <li class="lg:w-auto w-1/4 group lg:border-b border-neutral-200 lg:border-r-0 border-r">
+                <a href="../info/info_location.html" class="md:h-[88px] h-20 w-full block relative group-hover:text-[#12757C] transition-all duration-300 ease-out">
+                    <span class="block pt-[34px] absolute w-full left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center
+                        before:content-[''] before:absolute before:top-0 before:left-1/2 before:transform before:-translate-x-1/2 before:bg-center before:bg-no-repeat before:bg-contain before:bg-[url('../assets/images/global/quick_watch.png')] before:transition-all before:duration-300 before:ease-out group-hover:before:bg-[url('../assets/images/global/quick_watch_hover.png')] md:before:w-8 before:w-[30px] md:before:h-8 before:h-[30px]">
+                        진료시간
+                    </span>
+                </a>
+            </li>
+            <li class="lg:w-auto w-1/4 group">
+                <a href="../info/info_location.html" class="md:h-[88px] h-20 w-full block relative group-hover:text-[#12757C] transition-all duration-300 ease-out">
+                    <span class="block pt-[34px] absolute w-full left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 text-center
+                        before:content-[''] before:absolute before:top-0 before:left-1/2 before:transform before:-translate-x-1/2 before:bg-center before:bg-no-repeat before:bg-contain before:bg-[url('../assets/images/global/quick_location.png')] before:transition-all before:duration-300 before:ease-out group-hover:before:bg-[url('../assets/images/global/quick_location_hover.png')] md:before:w-8 before:w-[30px] md:before:h-8 before:h-[30px]">
+                        오시는길
+                    </span>
+                </a>
+            </li>
+        </ul>
+        <button id="topBtn" onclick="scrollToTop();" class="lg:static fixed right-[30px] bottom-[110px] mx-auto font-semibold text-[12px] text-white bg-[rgba(0,0,0,0.75)] md:w-[60px] w-[52px] md:leading-[60px] leading-[52px] rounded-full">
+            TOP
+        </button>
+    </div>
+    <!-- quickMenu Fin -->
+
+
+    <section class="lg:pt-[90px] md:pt-20 pt-[60px]">
+        <div class="lg:h-[440px] md:h-[400px] h-[360px] mx-auto w-[90%] bg-center bg-cover bg-no-repeat md:rounded-[40px] rounded-[20px] overflow-hidden" style="background-image: url('../assets/images/location/banner.png');">
+            <div class="lg:h-[calc(100%-68px)] h-[calc(100%-52px)] w-full flex justify-center items-center">
+                <h2 class="break-keep one w-[90%] mx-auto text-white text-center lg:text-6xl md:text-[48px] text-[36px] lg:leading-[70px] md:leading-[60px] leading-[50px]">
+                    <span class="block lg:text-[22px] md:text-xl text-base leading-[22px] lg:mb-5 md:mb-4 mb-2">
+                        지점안내
+                    </span>
+                    365매일한방병원 <br class="lg:hidden block">동대문점
+                </h2>
+            </div>
+            <ul class="flex md:flex-nowrap flex-wrap font-semibold lg:text-[22px] md:text-xl text-base text-center bg-[#E6EFF0]">
+                <li class="w-1/2 relative
+                    before:content-[''] before:absolute before:w-full before:h-px before:bg-white before:bottom-0 before:left-0 md:before:hidden before:block">
+                    <a href="" class="block lg:leading-[68px] md:leading-[52px] leading-[54px] text-neutral-700 bg-[#E6EFF0]">
+                        의료진 · 시설안내
+                    </a>
+                </li>
+                <li class="w-1/2 relative
+                    after:content-[''] after:w-px after:bg-white after:h-full after:absolute after:right-0 after:top-0
+                    before:content-[''] before:absolute before:w-full before:h-px before:bg-white before:bottom-0 before:left-0 md:before:hidden before:block">
+                    <a href="" class="block lg:leading-[68px] md:leading-[52px] leading-[54px] text-white bg-[#12757C]">
+                        진료안내 · 오시는 길
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </section>
+    <!-- section1 Fin -->
+
+    <section class="section1">
+        <div class="lg:pt-[120px] md:pt-20 pt-[60px] 2xl:w-[1280px] w-[90%] mx-auto">
+            <h3 class="one text-center lg:text-[48px] md:text-[40px] text-[28px] lg:mb-[60px] md:mb-12 mb-8">
+                진료안내
+            </h3>
+            <div class="flex md:flex-nowrap flex-wrap lg:gap-5 md:gap-6 gap-3">
+                <div class="md:h-auto h-[250px] md:w-1/2 w-full rounded-xl bg-[#F8F7F6] lg:p-[60px] md:p-12 p-7 box-border">
+                    <h4 class="text-[#936F5C] lg:text-[32px] md:text-[28px] text-xl font-semibold lg:pl-12 md:pl-9 pl-8 relative lg:pb-4 pb-2 border-b border-neutral-700 lg:mb-8 md:mb-7 mb-4
+                        before:content-[''] lg:before:w-10 md:before:w-8 before:w-6 lg:before:h-10 md:before:h-8 before:h-6 before:absolute before:left-0 lg:before:top-[-6px] md:before:top-0 before:top-[2px] before:bg-contain before:bg-no-repeat before:bg-center before:bg-[url('../assets/images/location/section2_icon1.png')]">
+                        진료시간
+                    </h4>
+                    <div class="flex flex-col gap-1 md:mb-5 mb-3 lg:text-[22px] md:text-[20px] text-base">
+                        <div class="flex gap-y-1">
+                            <span class="block lg:w-[150px] md:w-[120px] w-[95px] font-semibold text-neutral-900">
+                                평일
+                            </span>
+                            <span class="lg:w-[calc(100%-150px)] md:w-[calc(100%-120px)] w-[calc(100%-95px)] block text-neutral-700">
+                                오전 09:00 ~ 오후 08:30
+                            </span>
+                        </div>
+                        <div class="flex flex-wrap gap-y-1">
+                            <span class="block lg:w-[150px] md:w-[120px] w-[95px] font-semibold text-neutral-900">
+                                토요일
+                            </span>
+                            <span class="lg:w-[calc(100%-150px)] md:w-[calc(100%-120px)] w-[calc(100%-95px)] block text-neutral-700">
+                                오전 09:00 ~ 오후 04:00
+                            </span>
+                        </div>
+                        <div class="flex flex-wrap gap-y-1">
+                            <span class="block lg:w-[150px] md:w-[120px] w-[95px] font-semibold text-neutral-900">
+                                일요일·공휴일
+                            </span>
+                            <span class="lg:w-[calc(100%-150px)] md:w-[calc(100%-120px)] w-[calc(100%-95px)] block text-neutral-700">
+                                오전 09:00 ~ 오후 04:00
+                            </span>
+                        </div>
+                        <div class="flex flex-wrap gap-y-1">
+                            <span class="block lg:w-[150px] md:w-[120px] w-[95px] font-semibold text-neutral-900">
+                                점심시간
+                            </span>
+                            <span class="lg:w-[calc(100%-150px)] md:w-[calc(100%-120px)] w-[calc(100%-95px)] block text-neutral-700">
+                                정상진료
+                            </span>
+                        </div>
+                    </div>
+                    <span class="block font-semibold text-lg text-[#936F5C]">
+                        365일 매일진료 · 평일매일 야간진료
+                    </span>
+                </div>
+                <!-- left Fin -->
+                <div class="md:h-auto h-[250px] md:w-1/2 w-full overflow-hidden rounded-xl bg-[#F6F9FA] lg:p-[60px] md:p-12 p-7 box-border relative
+                    after:content-[''] after:absolute md:after:right-[60px] after:right-5 md:after:bottom-[-70px] after:bottom-[-40px] after:bg-center after:bg-no-repeat after:bg-contain after:bg-[url('../assets/images/location/reservation_bg.png')] md:after:w-[280px] after:w-[160px] md:after:h-[280px] after:h-[160px]">
+                    <h4 class="text-[#12757C] lg:text-[32px] md:text-[28px] text-xl font-semibold lg:pl-12 md:pl-9 pl-8 relative lg:pb-4 pb-2 border-b border-neutral-700 lg:mb-8 md:mb-7 mb-3
+                        before:content-[''] lg:before:w-10 md:before:w-8 before:w-6 lg:before:h-10 md:before:h-8 before:h-6 before:absolute before:left-0 lg:before:top-[-6px] md:before:top-0 before:top-[2px] before:bg-contain before:bg-no-repeat before:bg-center before:bg-[url('../assets/images/location/section2_icon2.png')]">
+                        상담 및 예약
+                    </h4>
+                    <a href="tel:+82029290365" class="block lg:text-[40px] md:text-[36px] text-[24px] font-bold text-neutral-900">
+                        02-929-0365
+                    </a>
+                </div>
+                <!-- right Fin -->
+            </div>
+        </div>
+        <!-- 동대문점 진료안내 Fin -->
+        <div class="lg:pt-[120px] md:pt-20 pt-[60px]">
+            <h3 class="one text-center lg:text-[48px] md:text-[40px] text-[28px] lg:mb-[60px] md:mb-12 mb-8">
+                오시는 길
+            </h3>
+            <div class="w-full md:h-[640px] h-[360px] relative lg:mb-[110px] md:mb-20 mb-[72px]">
+                <iframe class="w-full h-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3162.1404386348386!2d127.02174891043462!3d37.575310571919694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca38ee20a645d%3A0xb2e2647ef87591a5!2zMzY166ek7J287ZWc67Cp67OR7JuQ!5e0!3m2!1sko!2skr!4v1747784295172!5m2!1sko!2skr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <span class="2xl:w-[1280px] w-[90%] bg-white text-center block rounded-2xl lg:py-8 md:py-6 py-4 font-semibold lg:text-[22px] md:text-xl text-base text-neutral-900 absolute left-1/2 transform -translate-x-1/2 lg:bottom-[-50px] bottom-[-38px]">
+                    서울 동대문구 천호대로 3 1층 <br class="md:hidden block">(신설동역 6번 출구 도보 1분거리)
+                </span>
+            </div>
+            <div class="2xl:w-[1280px] w-[90%] mx-auto border-b border-neutral-200">
+                <div class="flex md:flex-nowrap flex-wrap md:gap-5 gap-2 text-center font-semibold lg:text-lg md:text-base text-sm lg:mb-[60px] md:mb-[56px] mb-8">
+                    <a href="" class="block md:w-1/2 w-full bg-[#03C75A] text-white lg:py-4 py-2 rounded-full">
+                        <span class="inline-block lg:pl-8 md:pl-[26px] pl-6 relative
+                            before:content-[''] lg:before:w-5 md:before:w-[18px] before:w-4 lg:before:h-5 md:before:h-[18px] before:h-4 before:absolute before:left-0 before:top-1/2 before:transform before:-translate-y-1/2 before:bg-center before:bg-no-repeat before:bg-contain before:bg-[url('../assets/images/location/naver_icon.png')]">
+                            네이버 길찾기
+                        </span>
+                    </a>
+                    <a href="" class="block md:w-1/2 w-full bg-[#FAE100] text-[#371D1E] lg:py-4 py-2 rounded-full">
+                        <span class="lg:pl-[44px] pl-7 relative
+                            before:content-[''] lg:before:w-[31px] md:before:w-[21px] before:w-5 lg:before:h-7 md:before:h-5 before:h-[18px] before:absolute before:left-0 before:top-1/2 before:transform before:-translate-y-1/2 before:bg-center before:bg-no-repeat before:bg-contain before:bg-[url('../assets/images/location/kakao_icon.png')]">
+                            카카오 길찾기
+                        </span>
+                    </a>
+                </div>
+                <!-- btnBox Fin -->
+
+                <div class="md:mb-[60px] mb-8">
+                    <h4 class="one lg:text-[40px] md:text-[36px] text-[24px] text-neutral-900 lg:pb-6 md:pb-5 pb-4 lg:mb-10 md:mb-8 mb-7 border-b border-neutral-700">
+                        대중교통 이용시
+                    </h4>
+                    <div class="flex md:flex-nowrap flex-wrap md:gap-0 gap-7">
+                        <div class="md:w-1/2 w-full">
+                            <h5 class="lg:text-[22px] md:text-xl text-base font-semibold text-neutral-900 mb-3">
+                                지하철 이용시
+                            </h5>
+                            <div class="flex gap-2 items-center">
+                                <div class="flex gap-1 text-center text-white lg:text-base text-sm">
+                                    <span class="block lg:w-8 w-7 lg:leading-[32px] leading-[28px] bg-[#015EAB] rounded-full">1</span>
+                                    <span class="block lg:w-8 w-7 lg:leading-[32px] leading-[28px] bg-[#1FB259] rounded-full">2</span>
+                                    <span class="block lg:w-[94px] w-20 lg:leading-[32px] leading-[28px] bg-[#D2D617] rounded-full">우이신설</span>
+                                </div>
+                                <span class="text-neutral-700 lg:text-lg md:text-base text-sm">
+                                    <span class="font-semibold text-neutral-900">신설동역 6번 출구</span>에서 도보 1분
+                                </span>
+                            </div>
+                        </div>
+                        <div class="md:w-1/2 w-full">
+                            <h5 class="lg:text-[22px] md:text-xl text-base font-semibold text-neutral-900 mb-3">
+                                버스 이용시
+                            </h5>
+                            <p class="lg:text-lg md:text-base text-sm text-neutral-700 mb-3">
+                                <strong class="font-semibold text-neutral-900">신설동역 · 서울풍물시장 정류소</strong> 또는 <strong class="font-semibold text-neutral-900">신설동역 정류소</strong> 하차
+                            </p>
+                            <div class="flex flex-col gap-1">
+                                <div class="flex items-start gap-2">
+                                    <span class="block bg-[#0978EE] text-white lg:w-[60px] w-[52px] text-center rounded-full lg:leading-[32px] leading-[28px] lg:text-base text-sm">
+                                        간선
+                                    </span>
+                                    <span class="lg:leading-[32px] leading-[28px] block text-neutral-700 lg:text-lg md:text-base text-sm">271, 420, 303, 370, 720, 721, N13, N26, N30</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="block bg-[#0EAF51] text-white lg:w-[60px] w-[52px] text-center rounded-full lg:leading-[32px] leading-[28px] lg:text-base text-sm">
+                                        지선
+                                    </span>
+                                    <span class="lg:leading-[32px] leading-[28px] block text-neutral-700 lg:text-lg md:text-base text-sm">2112, 2221, 2233</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="block bg-[#EC3A3A] text-white lg:w-[60px] w-[52px] text-center rounded-full lg:leading-[32px] leading-[28px] lg:text-base text-sm">
+                                        급행
+                                    </span>
+                                    <span class="lg:leading-[32px] leading-[28px] block text-neutral-700 lg:text-lg md:text-base text-sm">9301, 9403</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 대중교통 이용시 Fin -->
+
+                <div class="lg:pb-[120px] md:pb-20 pb-[60px]">
+                    <h4 class="one lg:text-[40px] md:text-[36px] text-[24px] text-neutral-900 lg:pb-6 md:pb-5 pb-4 lg:mb-10 md:mb-8 mb-7 border-b border-neutral-700">
+                        자가용 이용시
+                    </h4>
+                    <p class="text-neutral-700 lg:text-lg md:text-base text-sm">
+                        네비게이션에 주소 입력 후 <strong class="text-neutral-900 font-semibold">동진회관 주차장</strong> 이용 (주차 지원)
+                    </p>
+                </div>
+                <!-- 자가용 이용시 Fin -->
+            </div>
+        </div>
+        <!-- 오시는길 Fin -->
+    </section>
+    <!-- section2 Fin -->
+
+
+    <footer class="bg-white border-t border-neutral-200 lg:pt-20 md:pt-[60px] pt-10 lg:pb-[100px] pb-[160px]">
+        <div class="2xl:w-[1280px] w-[90%] mx-auto">
+            <span class="md:mb-8 mb-7 block lg:w-[244px] w-[183px] lg:h-[48px] h-[36px] bg-contain bg-center bg-no-repeat" style="background-image: url('../assets/images/global/logo.png');"></span>
+            <ul class="flex flex-col 2xl:gap-1 gap-4 mb-5">
+                <li>
+                    <div class="flex gap-x-3 gap-y-2 2xl:flex-nowrap flex-wrap">
+                        <span class="block bg-neutral-100 lg:h-[28px] h-[25px] lg:leading-[28px] leading-[25px] text-neutral-500 lg:text-sm text-[12px] lg:w-20 w-[67px] text-center rounded-md">
+                            동대문점
+                        </span>
+                        <ul class="2xl:w-auto w-full text-neutral-700 text-base gap-x-2 gap-y-1 flex flex-wrap leading-[28px]">
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <div class="flex gap-[2px]">
+                                    <span class="font-semibold">
+                                        주소. 
+                                    </span>
+                                    <address class="not-italic">
+                                        서울 동대문구 천호대로 3, 1층
+                                    </address>
+                                </div>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    전화.
+                                </span>
+                                <a href="tel:+82029290365">
+                                    02-929-0365
+                                </a>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    상호명.
+                                </span>
+                                <span>
+                                    365매일한방병원 동대문점
+                                </span>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    대표자명.
+                                </span>
+                                <span>
+                                    금창준
+                                </span>
+                            </li>
+                            <li>
+                                <span class="font-semibold">
+                                    사업자등록번호.
+                                </span>
+                                <span>
+                                    450-50-00627
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <div class="flex gap-x-3 gap-y-2 2xl:flex-nowrap flex-wrap">
+                        <span class="block bg-neutral-100 lg:h-[28px] h-[25px] lg:leading-[28px] leading-[25px] text-neutral-500 lg:text-sm text-[12px] lg:w-20 w-[67px] text-center rounded-md">
+                            안양평촌점
+                        </span>
+                        <ul class="2xl:w-auto w-full text-neutral-700 text-base gap-x-2 gap-y-1 flex flex-wrap leading-[28px]">
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <div class="flex gap-[2px]">
+                                    <span class="font-semibold">
+                                        주소. 
+                                    </span>
+                                    <address class="not-italic">
+                                        경기 안양시 동안구 시민대로 199, 4층
+                                    </address>
+                                </div>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    전화.
+                                </span>
+                                <a href="tel:+820313413650">
+                                    031-341-3650
+                                </a>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    상호명.
+                                </span>
+                                <span>
+                                    365매일한방병원 안양평촌점
+                                </span>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    대표자명.
+                                </span>
+                                <span>
+                                    정연재
+                                </span>
+                            </li>
+                            <li>
+                                <span class="font-semibold">
+                                    사업자등록번호.
+                                </span>
+                                <span>
+                                    169-20-01572
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <div class="flex gap-x-3 gap-y-2 2xl:flex-nowrap flex-wrap">
+                        <span class="block bg-neutral-100 lg:h-[28px] h-[25px] lg:leading-[28px] leading-[25px] text-neutral-500 lg:text-sm text-[12px] lg:w-20 w-[67px] text-center rounded-md">
+                            분당성남점
+                        </span>
+                        <ul class="2xl:w-auto w-full text-neutral-700 text-base gap-x-2 gap-y-1 flex flex-wrap leading-[28px]">
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <div class="flex gap-[2px]">
+                                    <span class="font-semibold">
+                                        주소. 
+                                    </span>
+                                    <address class="not-italic">
+                                        경기 성남시 분당구 성남대로916번길 5, 관보빌딩 4층
+                                    </address>
+                                </div>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    전화.
+                                </span>
+                                <a href="tel:+820313413650">
+                                    031-341-3650
+                                </a>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    상호명.
+                                </span>
+                                <span>
+                                    365매일한방병원 동대문점
+                                </span>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    대표자명.
+                                </span>
+                                <span>
+                                    금창준
+                                </span>
+                            </li>
+                            <li>
+                                <span class="font-semibold">
+                                    사업자등록번호.
+                                </span>
+                                <span>
+                                    601-34-42735
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+                <li>
+                    <div class="flex gap-x-3 gap-y-2 2xl:flex-nowrap flex-wrap">
+                        <span class="block bg-neutral-100 lg:h-[28px] h-[25px] lg:leading-[28px] leading-[25px] text-neutral-500 lg:text-sm text-[12px] lg:w-20 w-[67px] text-center rounded-md">
+                            경기광주점
+                        </span>
+                        <ul class="2xl:w-auto w-full text-neutral-700 text-base gap-x-2 gap-y-1 flex flex-wrap leading-[28px]">
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <div class="flex gap-[2px]">
+                                    <span class="font-semibold">
+                                        주소. 
+                                    </span>
+                                    <address class="not-italic">
+                                        경기 광주시 광주대로 31, 6층
+                                    </address>
+                                </div>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    전화.
+                                </span>
+                                <a href="tel:+820313413650">
+                                    031-341-3650
+                                </a>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    상호명.
+                                </span>
+                                <span>
+                                    365매일한방병원 경기광주점
+                                </span>
+                            </li>
+                            <li class="pr-2 relative
+                                after:content-[''] after:absolute after:right-0 after:top-1/2 after:transform after:-translate-y-1/2 after:w-[1px] after:h-[12px] after:bg-neutral-400">
+                                <span class="font-semibold">
+                                    대표자명.
+                                </span>
+                                <span>
+                                    임한빛
+                                </span>
+                            </li>
+                            <li>
+                                <span class="font-semibold">
+                                    사업자등록번호.
+                                </span>
+                                <span>
+                                    581-27-01674
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+            <p class="text-neutral-500 lg:text-sm text-[12px]">
+                Copyright ⓒ 2025. 365 Meail Korean Medicine Hospital. All Right Reserved. 
+            </p>
+        </div>
+        
+    </footer>
+    <!-- footer Fin -->
+
+
+
+    <script>
+        let nav = document.querySelector('nav');
+
+        document.getElementById('nav').addEventListener('mouseover', function(){
+            document.getElementById('header_pc').classList.add('rounded-b-2xl', 'pb-12');
+        })
+        document.getElementById('nav').addEventListener('mouseout', function(){
+            document.getElementById('header_pc').classList.remove('rounded-b-2xl', 'pb-12');
+        })
+    </script>
+    <!-- 메뉴 호버 시 하단 padding, rounded 값 -->
+
+    <script>
+        for (let i = 1; i <= 8; i++) {
+            const box = document.querySelector(`.menuBox${i}`);
+            const menu = document.querySelector(`.menu${i}`);
+            const span = menu.querySelector('span');
+
+            box.addEventListener('mouseover', () => {
+                menu.classList.add('text-[#12757C]');
+                span.classList.add('after:block');
+                span.classList.remove('after:hidden');
+            });
+
+            box.addEventListener('mouseout', () => {
+                menu.classList.remove('text-[#12757C]');
+                span.classList.remove('after:block');
+                span.classList.add('after:hidden');
+            });
+
+            menu.addEventListener('mouseover', () => {
+                span.classList.add('after:block');
+                span.classList.remove('after:hidden');
+            });
+
+            menu.addEventListener('mouseout', () => {
+                span.classList.remove('after:block');
+                span.classList.add('after:hidden');
+            });
+        }
+    </script>
+    <!-- menu hover시 우측 상단 동그라미 -->
+    <!-- ---------------------------- header pc Fin ---------------------------- -->
+    
+    
+    <script>
+        document.getElementById('hamburger').addEventListener('click', function(){
+            
+            let firstSpan = document.querySelector('#hamburger span:nth-child(1)');
+            let secondSpan = document.querySelector('#hamburger span:nth-child(2)');
+            let lastSpan = document.querySelector('#hamburger span:nth-child(3)');
+            let nav_mo = document.querySelector('#header_mo nav');
+            const bodyElement = document.body;
+            
+            nav_mo.classList.toggle('active');
+            bodyElement.classList.add('overflow-y-hidden');
+
+            if(nav_mo.classList.contains('active')){
+                // nav_mo.style.maxHeight = nav_mo.scrollHeight + 'px';
+                nav_mo.classList.add('right-0');
+                nav_mo.classList.remove('right-[-100%]');
+
+                firstSpan.classList.add('translate-y-1');
+                firstSpan.classList.add('rotate-45');
+                secondSpan.classList.add('-translate-y-[4px]', 'w-[26px]');
+                secondSpan.classList.add('-rotate-45');
+                lastSpan.classList.add('hidden');
+                
+            } else {
+                // nav_mo.style.maxHeight = null;
+                nav_mo.classList.remove('right-0');
+                nav_mo.classList.add('right-[-100%]');
+
+                firstSpan.classList.remove('translate-y-1');
+                firstSpan.classList.remove('rotate-45');
+                secondSpan.classList.remove('-translate-y-[4px]', 'w-[26px]');
+                secondSpan.classList.remove('-rotate-45');
+                lastSpan.classList.remove('hidden');
+                
+                bodyElement.classList.remove('overflow-y-hidden');
+            }
+
+            document.querySelectorAll('nav ul li a').forEach(anchor => {
+                anchor.addEventListener('click', function() {
+                    let nav_mo = document.querySelector('#header_mo nav');
+                    nav_mo.style.maxHeight = null;
+                    nav_mo.classList.remove('active');
+
+                    firstSpan.classList.remove('translate-y-1');
+                    firstSpan.classList.remove('rotate-45');
+                    secondSpan.classList.remove('-translate-y-[3px]');
+                    secondSpan.classList.remove('-rotate-45');
+                    lastSpan.classList.remove('hidden');
+                });
+            });
+        })
+    </script>
+    <!-- header_mo hamburger Fin -->
+
+    <script>
+        // Accordion 기능 구현
+        const accordionFaqs = document.querySelectorAll('.siteMap-accordion-header');
+
+        accordionFaqs.forEach(header => {
+            header.addEventListener('click', function() {
+                // 클릭된 header 요소에 'active' 클래스 토글
+                this.classList.toggle('active');
+
+                const siteMap_svg = this.querySelector('svg');
+                
+                // 'active' 클래스가 추가된 경우 svg 스타일 변경
+                if (this.classList.contains('active')) {
+                    const title = this.querySelector('h2');
+                    title.classList.remove('whitespace-nowrap', 'overflow-hidden', 'text-ellipsis', 'text-neutral-900');
+                    title.classList.add('text-[#12757C]');
+                    if (siteMap_svg) {
+                        siteMap_svg.style.transform = 'rotate(180deg)';
+                        // siteMap_svg.style.color = '#12757C';
+                    }
+                } else {
+                    const title = this.querySelector('h2');
+                    title.classList.add('whitespace-nowrap', 'overflow-hidden', 'text-ellipsis', 'text-neutral-900');
+                    title.classList.remove('text-[#12757C]');
+                    if (siteMap_svg) {
+                        siteMap_svg.style.transform = 'rotate(0deg)';
+                        // siteMap_svg.style.color = '#3B82F6';
+                    }
+                }
+
+                // 현재 클릭된 header의 sibling인 content 요소
+                const content = this.nextElementSibling;
+
+                // 다른 모든 내용은 숨기기
+                const allContents = document.querySelectorAll('.siteMap-accordion-content');
+                allContents.forEach(item => {
+                    if (item !== content) {
+                        item.style.maxHeight = null;  // 다른 항목 숨기기
+                        item.previousElementSibling.classList.remove('active');
+
+                        const siteMap_svg = item.previousElementSibling.querySelector('svg');
+                        if (siteMap_svg) {
+                            siteMap_svg.style.transform = 'rotate(0deg)';
+                            // siteMap_svg.style.color = '#3B82F6';
+                        }
+
+                        const title = item.previousElementSibling.querySelector('h2');
+                        title.classList.add('whitespace-nowrap', 'overflow-hidden', 'text-ellipsis', 'text-neutral-900');
+                        title.classList.remove('text-[#12757C]');
+                    }
+                });
+
+                // 클릭된 content만 토글 (보이거나 숨기기)
+                if (content.style.maxHeight) {
+                    // 이미 열려 있으면 숨김
+                    content.style.maxHeight = null;
+                } else {
+                    // content의 scrollHeight를 max-height로 설정하여 내용 크기에 맞게 펼침
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                }
+            });
+        });
+
+    </script>
+    <!-- header_mo accordian Fin -->
+     
+    <script>
+        // 스크롤을 최상단으로 올리는 함수
+       function scrollToTop() {
+           window.scrollTo({ top: 0, behavior: 'smooth' });
+       }
+    </script>
+    <!-- quickMenu topBtn Fin -->
+    <!-- ---------------------------- header mo Fin ---------------------------- -->
+</body>
+</html>
